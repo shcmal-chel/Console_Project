@@ -1,0 +1,7 @@
+C:\Users\schma\source\repos\Console_Project\bin\Debug\Console_Project.exe.config
+C:\Users\schma\source\repos\Console_Project\bin\Debug\Console_Project.exe
+C:\Users\schma\source\repos\Console_Project\bin\Debug\Console_Project.pdb
+C:\Users\schma\source\repos\Console_Project\obj\Debug\Console_Project.csproj.AssemblyReference.cache
+C:\Users\schma\source\repos\Console_Project\obj\Debug\Console_Project.csproj.CoreCompileInputs.cache
+C:\Users\schma\source\repos\Console_Project\obj\Debug\Console_Project.exe
+C:\Users\schma\source\repos\Console_Project\obj\Debug\Console_Project.pdb
